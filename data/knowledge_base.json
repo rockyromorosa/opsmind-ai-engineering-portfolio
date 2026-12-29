@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ORDER-1048",
+    "title": "Sample order ORD-1048 \u2014 reservation issue",
+    "category": "Orders",
+    "body": "Order ORD-1048 is on hold because its inventory reservation failed for SKU EXT-204. The requested quantity is 8 units, but the available quantity in the sample warehouse is 3 units. Support should verify available-to-promise stock and review the allocation rule before attempting a reallocation. This example does not authorize changing a real order."
+  },
+  {
+    "id": "ORDER-1052",
+    "title": "Sample order ORD-1052 \u2014 address validation",
+    "category": "Orders",
+    "body": "Order ORD-1052 could not progress to shipping because the delivery address is missing a valid postal code. The order state is ADDRESS_REVIEW. The recommended next action is to request corrected address details and rerun the normal validation flow after approval."
+  },
+  {
+    "id": "ORDER-1056",
+    "title": "Sample order ORD-1056 \u2014 carrier label generation",
+    "category": "Orders",
+    "body": "Order ORD-1056 is packed but not shipped because the carrier label service returned LABEL_UNAVAILABLE. The package weight is 2.1 kg. Support should inspect the carrier response, confirm package dimensions, and retry only using the approved support procedure."
+  },
+  {
+    "id": "INV-201",
+    "title": "Low stock alert for SKU EXT-204",
+    "category": "Inventory",
+    "body": "SKU EXT-204 has 3 available units and a reorder threshold of 10. It is flagged LOW_STOCK. Purchase planning should review incoming replenishment and open reservations. The sample data is fictional."
+  },
+  {
+    "id": "RET-201",
+    "title": "Return RMA-201 awaiting inspection",
+    "category": "Returns",
+    "body": "Return RMA-201 is marked RECEIVED_PENDING_INSPECTION. The customer requested a refund for one accessory. Policy requires the inspection result before refund authorization. No automatic refund should be issued."
+  },
+  {
+    "id": "RET-202",
+    "title": "Return RMA-202 completed",
+    "category": "Returns",
+    "body": "Return RMA-202 has passed inspection and the refund was marked completed in the fictional test dataset. The record is for demonstration only and is not evidence of an actual payment."
+  },
+  {
+    "id": "POL-REFUNDS",
+    "title": "Sample returns and refund policy",
+    "category": "Policies",
+    "body": "Customers may request a return within 30 days of delivery for eligible unopened products. Refund processing begins after the returned item passes inspection. Custom orders are not eligible unless required by applicable law. This is a fictional policy for development testing, not legal advice."
+  },
+  {
+    "id": "POL-SHIPPING",
+    "title": "Sample shipping and delivery policy",
+    "category": "Policies",
+    "body": "Standard shipping is estimated at 3 to 7 business days after dispatch. Expedited shipping is estimated at 1 to 3 business days after dispatch. Shipping estimates exclude order holds, address review, and carrier disruptions. All values are fictional."
+  },
+  {
+    "id": "PROC-ORDER-HOLD",
+    "title": "Order hold investigation checklist",
+    "category": "Operations",
+    "body": "When an order is on hold, first read the current order state, then inspect validation errors, available inventory, and any failed integration response. Record the evidence and recommend a supported next step. Never silently change an order based only on an AI-generated answer."
+  },
+  {
+    "id": "PROC-SAFETY",
+    "title": "Read-only operation and data privacy rules",
+    "category": "Operations",
+    "body": "This demonstration assistant is read-only. It can search local fictional knowledge records, but it cannot change order states, inventory, payments, or external systems. Do not upload employer-confidential materials or real customer personal information."
+  },
+  {
+    "id": "PROD-EXT-204",
+    "title": "Sample product EXT-204",
+    "category": "Products",
+    "body": "EXT-204 is a sample 18-inch clip-in hair extension product with a list price of $79.00, 3 units available, and 10 as the reorder threshold. This is an invented product for an independent portfolio demonstration."
+  },
+  {
+    "id": "REPORT-DEC",
+    "title": "Sample December order support summary",
+    "category": "Reports",
+    "body": "In the fictional December dataset, 120 orders were processed; 7 required manual support review, including address validation, inventory holds, and carrier errors. These are synthetic figures and must not be presented as real business performance."
+  }
+]

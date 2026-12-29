@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OpsMind AI — Knowledge Assistant</title><link rel="stylesheet" href="/static/styles.css"></head>
+<body>
+<div class="app">
+<aside class="sidebar">
+ <div class="brand"><span class="mark">✳</span><div><strong>OpsMind<span> AI</span></strong><small>KNOWLEDGE SYSTEM</small></div></div>
+ <div class="workspace-label">WORKSPACE</div>
+ <div class="nav current">▤ &nbsp; Knowledge Assistant</div><div class="nav">◫ &nbsp; Fictional Operations</div>
+ <div class="side-bottom"><div class="side-status"><span class="pulse"></span> Local prototype · Read-only</div><small>Independent portfolio project<br>Python + FastAPI + optional LLM</small></div>
+</aside>
+<main class="content">
+ <header><div class="breadcrumb">Workspace &nbsp; / &nbsp; <b>Knowledge Assistant</b></div><span class="prototype">PORTFOLIO PROTOTYPE</span></header>
+ <section class="intro"><div class="eyebrow">EXPLAINABLE OPERATIONS SUPPORT</div><h1>Ask smarter questions.<br><em>Find grounded answers.</em></h1><p>Search fictional eCommerce orders, inventory records, and support procedures. Each answer includes its original source records.</p></section>
+ <section class="stats"><div><small>KNOWLEDGE RECORDS</small><b id="doc-count">—</b></div><div><small>DATA SOURCE</small><b>Sample data</b></div><div><small>ANSWER MODE</small><b id="answer-mode">Checking…</b></div></section>
+ <section class="chat-panel"><div class="panel-heading"><span>✳ &nbsp; Operations knowledge assistant</span><span class="badge">READ-ONLY</span></div>
+   <div class="prompts"><button class="suggestion" data-question="Why is order ORD-1048 on hold?">Why is ORD-1048 on hold?</button><button class="suggestion" data-question="What is the refund policy?">Explain the refund policy</button><button class="suggestion" data-question="Which SKU has low stock?">Find low-stock inventory</button></div>
+   <form id="ask-form"><label for="question">Ask a question about the sample operations data</label><div class="question-box"><input type="text" id="question" placeholder="e.g. Why is order ORD-1052 not shipping?" maxlength="600" minlength="3" required autocomplete="off"><button id="send" type="submit">Ask →</button></div></form>
+   <div id="response" class="response" aria-live="polite"><div class="empty"><span>⌕</span><b>Answers with sources, not guesses</b><p>Choose a sample question or enter your own to get started.</p></div></div>
+ </section>
+ <footer>This is a fictional demonstration application. No real customer records or system changes. &nbsp; • &nbsp; <a href="/docs">Explore REST API</a></footer>
+</main>
+</div><script src="/static/app.js" defer></script>
+</body></html>

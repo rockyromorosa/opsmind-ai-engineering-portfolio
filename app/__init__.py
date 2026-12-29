@@ -1,0 +1,1 @@
+"""OpsMind prototype application."""
